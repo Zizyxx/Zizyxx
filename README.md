@@ -12,7 +12,6 @@
 
 A passionate Informatics student at UIN Jakarta, driven by technology and creativity. My world revolves around:
 
-* 💻 Coding (Python, Assembly, Web)
-* 🖧 Network Engineering
-* 🎬 Video Editing
-* 📸 Photography & Videography
+* 💻 Full-Stack Web Dev
+* 🎬 Video Production
+* 📸 Photography
